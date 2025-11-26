@@ -10,6 +10,7 @@ Clean Streamlit interface
 
 Downloadable itineraries
 
+
 This project is perfect for:
 
 Developers learning AI apps
@@ -21,6 +22,7 @@ Students
 Travel-content creators
 
 People starting their first Streamlit project
+
 
 🚀 Features
 
@@ -35,5 +37,6 @@ Outputs detailed day-by-day plans
 Includes restaurants, activities, and hidden gems
 
 Downloadable itinerary file
+
 
 Modern Streamlit UI
